@@ -432,7 +432,18 @@
 
                 <!-- 9. E-LAPOR -->
                 <template x-if="currentTab === 'elapor'">
-                    <div class="h-full w-full"></div>
+                    <div class="h-full w-full flex items-center justify-center p-6">
+                        <div class="bg-white border border-slate-200 rounded-3xl p-12 text-center max-w-lg shadow-sm space-y-4">
+                            <div class="w-20 h-20 bg-amber-50 rounded-2xl flex items-center justify-center text-kuning-emas mx-auto text-3xl shadow-inner">
+                                <i class="fa-solid fa-person-digging"></i>
+                            </div>
+                            <h3 class="font-outfit font-bold text-2xl text-biru-tua">Segera Hadir</h3>
+                            <span class="inline-block bg-amber-100 text-amber-800 text-[11px] font-mono px-3 py-1 rounded-full font-semibold uppercase tracking-wider">Dalam Proses Pekerjaan</span>
+                            <p class="text-slate-500 text-sm leading-relaxed">
+                                Fitur <strong>e-Lapor Pengampu/Wali</strong> sedang dalam tahap pengembangan sistem guna memaksimalkan pelaporan berkala secara digital.
+                            </p>
+                        </div>
+                    </div>
                 </template>
 
                 <!-- 10. DATA BANTU REGISTER -->
@@ -550,7 +561,7 @@
                     if (this.currentTab === 'layanan-selesai') return 'Klik Layanan — Rekapitulasi Berkas Selesai';
                     if (this.currentTab === 'tanda-terima') return 'Klik Layanan — Pusat Unggah & Arsip Tanda Terima';
                     if (this.currentTab === 'zoompah') return 'Pelaksanaan Sumpah Digital (Zoompah)';
-                    if (this.currentTab === 'elapor') return 'Pusat Pengaduan & e-Lapor';
+                    if (this.currentTab === 'elapor') return 'Pusat Pengaduan & e-Lapor Pengampu/Wali';
                     if (this.currentTab === 'databantu') return 'Pusat Referensi — Data Bantu Register';
                     if (this.currentTab === 'legalisasi-permohonan') return 'Legalisasi Dokumen — Loket Permohonan';
                     if (this.currentTab === 'legalisasi-verifikasi') return 'Legalisasi Dokumen — Ruang Verifikasi Berkas';
